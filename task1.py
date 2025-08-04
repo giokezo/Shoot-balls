@@ -224,7 +224,7 @@ def animate(image_path,k_m, g):
     cv2.destroyAllWindows()
 
 if __name__ == "__main__":
-    image_path = "Task1/3.jpg"
+    image_path = "3.jpg"
     k_m = 0.0001
     g = -9.8
     animate(image_path,k_m,g)
